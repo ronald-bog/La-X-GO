@@ -1,0 +1,32 @@
+#include <winver.h>
+
+101 ICON "app.ico"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,1,0
+ PRODUCTVERSION 1,0,1,0
+ FILEFLAGSMASK VS_FFI_FILEFLAGSMASK
+ FILEFLAGS 0
+ FILEOS VOS__WINDOWS32
+ FILETYPE VFT_APP
+ FILESUBTYPE 0
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName", "La X M\u00fasica"
+            VALUE "FileDescription", "La X"
+            VALUE "FileVersion", "1.0.1.0"
+            VALUE "InternalName", "LaX"
+            VALUE "LegalCopyright", "Copyright \u00a9 2026 La X M\u00fasica 103.9 FM"
+            VALUE "OriginalFilename", "LaX.exe"
+            VALUE "ProductName", "La X"
+            VALUE "ProductVersion", "1.0.1.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 0x4B0
+    END
+END
